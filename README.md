@@ -9,7 +9,7 @@ Open source for designers, developer, and theme phone and desktop
 
 ## Photos
 
-<h1><img src="preview.png" alt="Chiyara TTF" width="60%"></h1>
+<h1><img src="preview.png" alt="Chiyara TTF" width="100%"></h1>
 
 ### License
 MIT, in code 
